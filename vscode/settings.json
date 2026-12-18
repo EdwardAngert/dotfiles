@@ -3,7 +3,7 @@
   "editor.fontFamily": "JetBrains Mono, Menlo, Monaco, 'Courier New', monospace",
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
-  "editor.formatOnSave": true,
+  "editor.formatOnSave": false,
   "editor.renderWhitespace": "selection",
   "editor.rulers": [
     80,
@@ -13,6 +13,7 @@
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit"
   },
+  "editor.wordWrap": "on",
   // Appearance
   "workbench.colorTheme": "Catppuccin Mocha",
   // Terminal settings
@@ -55,5 +56,8 @@
   "files.associations": {
     "*.mdx": "markdown"
   },
-  "claudeCode.preferredLocation": "panel"
+  "claudeCode.preferredLocation": "panel",
+  "update.showReleaseNotes": false,
+  "workbench.browser.searchEngine": "none",
+  "workbench.startupEditor": "none"
 }

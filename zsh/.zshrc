@@ -209,9 +209,9 @@ mkcd() { mkdir -p "$@" && cd "$@"; }
 cdl() { cd "$@" && ls; }
 
 # Safety features
-alias rm='rm -i'
-alias cp='cp -i'
-alias mv='mv -i'
+# alias rm='rm -i'
+# alias cp='cp -i'
+# alias mv='mv -i'
 
 # Quick find/grep
 ff() { find . -type f -name "*$1*"; }
